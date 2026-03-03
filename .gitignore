@@ -1,6 +1,5 @@
 *.pem
 *.zip
-*.whl
 __pycache__/
 *.pyc
 .env
